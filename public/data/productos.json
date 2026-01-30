@@ -1,0 +1,23 @@
+[
+    {
+        "nombre":"Laptop",
+        "precio":1200,
+        "imagen":"https://media.es.wired.com/photos/6643c25c4f46a4d19c7ab47c/master/pass/HP-Spectre-x360-14-(2024)-Abstract-Background-SOURCE-Best-Buy.jpg"
+    },
+    {
+        "nombre":"PC",
+        "precio":1500,
+        "imagen":"https://www.corsair.com/us/en/s/gaming-pc-comparison?srsltid=AfmBOopg2K5CSEeDM_79BuzWnddfO40gLVFHxQ7uK3YYnKm5a1zySs2S"
+    },
+    {
+        "nombre":"Teclado",
+        "precio":200,
+        "imagen":"https://tecnomall.ec/producto/teclado-gamer-divipard-gk-60-retroiluminado-usb/"
+    },
+    {
+        "nombre":"Laptop",
+        "precio":105,
+        "imagen":"https://es.thermaltake.com/level-20-rgb-gaming-mouse.html"
+}
+
+]

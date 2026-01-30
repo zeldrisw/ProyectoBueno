@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gold Jewel - Tienda</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white font-light">
+
+<!-- BANNER PROMO -->
+<div class="w-full bg-black border-b border-amber-900">
+  <div id="banner"
+    class="text-amber-400 text-center py-2 text-sm font-medium cursor-pointer transition-all duration-500">
+    Descuentos de hasta el 20% al registrarse, <a href="../pages/registro.html"> ¡Regístrate!</a>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="bg-black border-b border-amber-900 sticky top-0 z-50">
+  <div class="max-w-screen-xl flex items-center justify-between mx-auto p-4">
+
+    <!-- LOGO -->
+    <a href="/" class="text-2xl tracking-widest text-amber-400 font-light">
+      GOLD JEWEL
+    </a>
+
+    <!-- BOTON MENU MOVIL -->
+    <button
+      data-collapse-toggle="navbar-menu"
+      type="button"
+      class="inline-flex items-center p-2 text-sm text-gray-400 rounded-lg md:hidden hover:bg-neutral-800 focus:outline-none"
+    >
+      ☰
+    </button>
+
+    <!-- MENU -->
+        <ul class="flex flex-col md:flex-row gap-4 md:gap-8 bg-black md:bg-transparent p-4 md:p-0 border md:border-0 border-amber-900 rounded-lg md:rounded-none">
+
+  <li>
+    <a href="/" class="block text-white hover:text-amber-400">Inicio</a>
+  </li>
+
+  <li>
+    <a href="/src/pages/tienda.html" class="block text-amber-400 font-semibold hover:text-amber-300">Colección</a>
+  </li>
+
+  <li>
+    <a href="/src/pages/nosotros.html" class="block text-white hover:text-amber-400">Nosotros</a>
+  </li>
+
+  <li>
+    <a href="/src/pages/contacto.html" class="block text-white hover:text-amber-400">Contacto</a>
+  </li>
+
+  <li>
+    <a href="/src/pages/registro.html" class="block text-white hover:text-amber-400"> Registro </a>
+  </li>
+</ul>
+
+    <!-- CARRITO -->
+    <a href="/src/pages/carrito.html"
+      class="relative p-2 border border-amber-900 rounded-full hover:border-amber-400 transition hidden md:block">
+      🛒
+      <span id="carrito-techno"
+        class="absolute -top-1 -right-1 bg-amber-600 text-xs rounded-full w-4 h-4 flex items-center justify-center">
+        0
+      </span>
+    </a>
+  </div>
+</nav>
+
+<!-- ===== ANILLOS ===== -->
+<section class="py-16 bg-black">
+  <div class="max-w-screen-xl mx-auto px-6">
+    <h2 class="text-3xl font-light mb-10 border-l-4 border-amber-600 pl-4 uppercase">
+      Anillos
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/FzjBtnBm/Whats-App-Image-2026-01-29-at-11-00-29-PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Anillo Oro Elegante</h3>
+        <p class="text-amber-400 font-semibold">$120</p>
+
+      <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Anillo Oro Elegante"
+  data-precio="120">
+  Agregar al carrito
+</button>
+
+
+      </div>
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/3x7Hw2XB/Whats_App_Image_2026_01_29_at_11_01_29_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Anillo Diamante</h3>
+        <p class="text-amber-400 font-semibold">$250</p>
+
+        <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Anillo Oro Diamante"
+  data-precio="250">
+  Agregar al carrito
+</button>
+
+
+      </div>
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/y8BzN0mT/Whats_App_Image_2026_01_29_at_11_04_14_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Anillo Minimalista</h3>
+        <p class="text-amber-400 font-semibold">$90</p>
+
+       <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Anillo Minimalista"
+  data-precio="90">
+  Agregar al carrito
+</button>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== COLLARES ===== -->
+<section class="py-16 bg-neutral-950">
+  <div class="max-w-screen-xl mx-auto px-6">
+    <h2 class="text-3xl font-light mb-10 border-l-4 border-amber-600 pl-4 uppercase">
+      Collares
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/RZ9z0w7L/Whats_App_Image_2026_01_29_at_11_05_41_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Collar Oro Fino</h3>
+        <p class="text-amber-400 font-semibold">$150</p>
+
+       <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Collar Oro Fino"
+  data-precio="150">
+  Agregar al carrito
+</button>
+
+      </div>
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/SxqpKc66/Whats_App_Image_2026_01_29_at_11_10_25_PM.jpg"
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Collar Diamante</h3>
+        <p class="text-amber-400 font-semibold">$300</p>
+
+      <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Collar Diamante"
+  data-precio="300">
+  Agregar al carrito
+</button>
+  </div> 
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/dVvK0G2R/Whats_App_Image_2026_01_29_at_11_12_46_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Collar Minimalista</h3>
+        <p class="text-amber-400 font-semibold">$90</p>
+
+      <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Collar Minimalista"
+  data-precio="90">
+  Agregar al carrito
+</button>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PULSERAS ===== -->
+<section class="py-16 bg-black">
+  <div class="max-w-screen-xl mx-auto px-6">
+    <h2 class="text-3xl font-light mb-10 border-l-4 border-amber-600 pl-4 uppercase">
+      Pulseras
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/Z5Zhq68N/Whats_App_Image_2026_01_29_at_11_24_42_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Pulsera Oro Blanco</h3>
+        <p class="text-amber-400 font-semibold">$110</p>
+
+        <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Pulcera de Oro Blanco"
+  data-precio="110">
+  Agregar al carrito
+</button>
+  
+      </div>
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/6pwNQCrG/Whats_App_Image_2026_01_29_at_11_24_02_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Pulsera Diamante</h3>
+        <p class="text-amber-400 font-semibold">$220</p>
+
+       <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Pulcera Diamante"
+  data-precio="220">
+  Agregar al carrito
+</button>
+      </div>
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/W1jP40Gq/Whats_App_Image_2026_01_29_at_11_26_09_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Pulsera Minimalista</h3>
+        <p class="text-amber-400 font-semibold">$70</p>
+
+       <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Pulcera Minimalista"
+  data-precio="70">
+  Agregar al carrito
+</button>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ARETES ===== -->
+<section class="py-16 bg-neutral-950">
+  <div class="max-w-screen-xl mx-auto px-6">
+    <h2 class="text-3xl font-light mb-10 border-l-4 border-amber-600 pl-4 uppercase">
+      Aretes
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/VNxgYWMY/2a3064f1a408567d3fa1bad8549450d1.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Aretes Oro</h3>
+        <p class="text-amber-400 font-semibold">$50</p>
+
+       <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Aretes de Oro"
+  data-precio="50">
+  Agregar al carrito
+</button>
+
+      </div>
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/KzkZTL05/Whats-App-Image-2026-01-29-at-11-13-58-PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Aretes Diamante</h3>
+        <p class="text-amber-400 font-semibold">$180</p>
+
+        <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Aretes Diamante"
+  data-precio="180">
+  Agregar al carrito
+</button>
+
+      </div>
+
+      <div class="bg-neutral-900 p-4 rounded-xl border border-amber-900 hover:border-amber-500 transition">
+        <img src="https://i.postimg.cc/XY30v9fC/Whats_App_Image_2026_01_29_at_11_22_04_PM.jpg" 
+        class="w-full h-60 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 shadow-xl"/>
+        <h3>Aretes Minimalistas</h3>
+        <p class="text-amber-400 font-semibold">$40</p>
+
+       <button
+  class="btn-agregar mt-3 w-full border border-amber-600 text-amber-400 py-2 rounded-lg"
+  data-nombre="Aretes Minimalista"
+  data-precio="40">
+  Agregar al carrito
+</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black border-t border-amber-900 py-10">
+  <div class="max-w-screen-xl mx-auto px-6 text-center text-gray-500 text-sm">
+    © 2026 Gold Jewel. El Erick y El Nicolas.
+  </div>
+</footer>
+
+<script type="module" src="../js/tienda.js"></script>
+</body>
+</html>
