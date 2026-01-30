@@ -80,13 +80,39 @@
     <span id="total-compra" class="text-2xl font-semibold text-amber-400">$0.00</span>
   </div>
 
+  <!-- BLOQUE DE PAGO -->
+<div class="mt-10 p-8 rounded-2xl bg-gradient-to-b from-neutral-950 to-black border border-amber-900">
+
+  <p class="text-xs tracking-[0.3em] text-gray-400 mb-6 uppercase">
+    Método de pago
+  </p>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <button
+      class="flex items-center justify-center gap-3 border border-amber-700 py-4 rounded-xl hover:bg-amber-600 hover:text-black transition">
+      💳 <span class="tracking-widest">Tarjeta</span>
+    </button>
+
+    <button
+      class="flex items-center justify-center gap-3 border border-amber-700 py-4 rounded-xl hover:bg-amber-600 hover:text-black transition">
+      📲 <span class="tracking-widest">Transferencia</span>
+    </button>
+  </div>
+
+  <a
+    href="pedido.html"
+    class="block mt-8 text-center bg-gradient-to-r from-amber-600 to-amber-500 text-black py-4 rounded-xl hover:scale-[1.01] transition font-medium tracking-widest uppercase shadow-lg">
+    Pagar ahora
+  </a>
+
+</div>
+
   <!-- BOTON LIMPIAR -->
   <button
     id="btn-limpiar-carrito"
     class="mt-6 border border-amber-600 px-6 py-2 text-amber-400 rounded-lg hover:bg-amber-600 hover:text-black transition tracking-widest uppercase text-sm">
     Vaciar carrito
   </button>
-
 </section>
 
 <!-- FOOTER -->
